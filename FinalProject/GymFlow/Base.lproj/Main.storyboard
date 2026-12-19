@@ -1,0 +1,1341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="gf-00001">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Main Tab Bar Controller-->
+        <scene sceneID="gf-00011">
+            <objects>
+                <tabBarController id="gf-00001" customClass="MainTabBarController" customModule="GymFlow" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="gf-00014">
+                        <rect key="frame" x="0.0" y="803" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="gf-00002" kind="relationship" relationship="viewControllers" id="gf-00015"/>
+                        <segue destination="gf-00003" kind="relationship" relationship="viewControllers" id="gf-00016"/>
+                        <segue destination="gf-00004" kind="relationship" relationship="viewControllers" id="gf-00017"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00012" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-302" y="-388"/>
+        </scene>
+        <!--Home-->
+        <scene sceneID="gf-00018">
+            <objects>
+                <navigationController id="gf-00002" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Home" id="gf-00021"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gf-00022">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gf-00005" kind="relationship" relationship="rootViewController" id="gf-00023"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00019" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-303" y="592"/>
+        </scene>
+        <!--Exercises-->
+        <scene sceneID="gf-00024">
+            <objects>
+                <navigationController id="gf-00003" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Exercises" id="gf-00027"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gf-00028">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gf-00006" kind="relationship" relationship="rootViewController" id="gf-00029"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00025" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="500" y="-711"/>
+        </scene>
+        <!--My Workout-->
+        <scene sceneID="gf-00030">
+            <objects>
+                <navigationController id="gf-00004" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="My Workout" id="gf-00033"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gf-00034">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="gf-00007" kind="relationship" relationship="rootViewController" id="gf-00035"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00031" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="560" y="627"/>
+        </scene>
+        <!--GymFlow-->
+        <scene sceneID="gf-00036">
+            <objects>
+                <viewController id="gf-00005" customClass="HomeViewController" customModule="GymFlow" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gf-00039">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView contentMode="scaleToFill" keyboardDismissMode="onDrag" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00041">
+                                <rect key="frame" x="0.0" y="172" width="393" height="563"/>
+                                <subviews>
+                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="18" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00042">
+                                        <rect key="frame" x="20" y="20" width="353" height="721"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0006">
+                                                <rect key="frame" x="0.0" y="0.0" width="353" height="177.33333333333334"/>
+                                                <subviews>
+                                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0007">
+                                                        <rect key="frame" x="17" y="17" width="319" height="143.33333333333334"/>
+                                                        <subviews>
+                                                            <label contentMode="scaleToFill" text="GYMFLOW  /  TRAIN SMART" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00055">
+                                                                <rect key="frame" x="0.0" y="0.0" width="319" height="15.666666666666666"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="13"/>
+                                                                <color key="textColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <stackView contentMode="scaleToFill" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0005">
+                                                                <rect key="frame" x="0.0" y="27.666666666666664" width="319" height="115.66666666666669"/>
+                                                                <subviews>
+                                                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="7" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0004">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="211" height="115.66666666666667"/>
+                                                                        <subviews>
+                                                                            <label contentMode="scaleToFill" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00056">
+                                                                                <rect key="frame" x="0.0" y="0.0" width="211" height="88.333333333333329"/>
+                                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                                <string key="text">Let's get
+stronger.</string>
+                                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="37"/>
+                                                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                            </label>
+                                                                            <label contentMode="scaleToFill" text="Your training. Your pace." lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00057">
+                                                                                <rect key="frame" x="0.0" y="95.333333333333343" width="211" height="20.333333333333329"/>
+                                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                                <color key="textColor" red="0.75686274509803919" green="0.79607843137254897" blue="0.75294117647058822" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                            </label>
+                                                                        </subviews>
+                                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                    </stackView>
+                                                                    <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" image="HeroDumbbell" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0001">
+                                                                        <rect key="frame" x="219" y="2" width="100" height="112"/>
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="width" priority="999" constant="100" id="v2-0002"/>
+                                                                            <constraint firstAttribute="height" constant="112" id="v2-0003"/>
+                                                                        </constraints>
+                                                                    </imageView>
+                                                                </subviews>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </stackView>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.14117647058823529" green="0.18823529411764706" blue="0.14901960784313725" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstItem="v2-0007" firstAttribute="leading" secondItem="v2-0006" secondAttribute="leading" constant="17" id="v2-0008"/>
+                                                    <constraint firstAttribute="trailing" secondItem="v2-0007" secondAttribute="trailing" constant="17" id="v2-0009"/>
+                                                    <constraint firstItem="v2-0007" firstAttribute="top" secondItem="v2-0006" secondAttribute="top" constant="17" id="v2-0010"/>
+                                                    <constraint firstAttribute="bottom" secondItem="v2-0007" secondAttribute="bottom" constant="17" id="v2-0011"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="18"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0012">
+                                                <rect key="frame" x="0.0" y="195.33333333333331" width="353" height="176"/>
+                                                <subviews>
+                                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0013">
+                                                        <rect key="frame" x="16" y="16" width="321" height="144"/>
+                                                        <subviews>
+                                                            <label contentMode="scaleToFill" text="TODAY’S PLAN" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00058">
+                                                                <rect key="frame" x="0.0" y="0.0" width="321" height="15.666666666666666"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="13"/>
+                                                                <color key="textColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <label contentMode="scaleToFill" text="Strength session" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00059">
+                                                                <rect key="frame" x="0.0" y="25.666666666666686" width="321" height="30"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="25"/>
+                                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <label contentMode="scaleToFill" text="0 exercises · 0 sets" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00060">
+                                                                <rect key="frame" x="0.0" y="65.666666666666686" width="321" height="20.333333333333329"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00062">
+                                                                <rect key="frame" x="0.0" y="96" width="321" height="48"/>
+                                                                <color key="backgroundColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00063"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                                <state key="normal" title="View workout">
+                                                                    <color key="titleColor" red="0.062745098039215685" green="0.062745098039215685" blue="0.062745098039215685" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <real key="value" value="14"/>
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <connections>
+                                                                    <action selector="workoutTapped:" destination="gf-00005" eventType="touchUpInside" id="gf-00064"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.14901960784313725" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstItem="v2-0013" firstAttribute="leading" secondItem="v2-0012" secondAttribute="leading" constant="16" id="v2-0014"/>
+                                                    <constraint firstAttribute="trailing" secondItem="v2-0013" secondAttribute="trailing" constant="16" id="v2-0015"/>
+                                                    <constraint firstItem="v2-0013" firstAttribute="top" secondItem="v2-0012" secondAttribute="top" constant="16" id="v2-0016"/>
+                                                    <constraint firstAttribute="bottom" secondItem="v2-0013" secondAttribute="bottom" constant="16" id="v2-0017"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="18"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <label contentMode="scaleToFill" text="Muscle groups" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00065">
+                                                <rect key="frame" x="0.0" y="389.33333333333337" width="353" height="26.333333333333314"/>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
+                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </label>
+                                            <stackView contentMode="scaleToFill" axis="vertical" spacing="9" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0038">
+                                                <rect key="frame" x="0.0" y="433.66666666666663" width="353" height="105"/>
+                                                <subviews>
+                                                    <stackView contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0024">
+                                                        <rect key="frame" x="0.0" y="0.0" width="353" height="48"/>
+                                                        <subviews>
+                                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0018">
+                                                                <rect key="frame" x="0.0" y="0.0" width="171.66666666666666" height="48"/>
+                                                                <color key="backgroundColor" red="0.16078431372549021" green="0.17647058823529413" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" priority="999" constant="48" id="v2-0019"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                <state key="normal" title="Chest">
+                                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <real key="value" value="13"/>
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <connections>
+                                                                    <action selector="muscleTapped:" destination="gf-00005" eventType="touchUpInside" id="v2-0020"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0021">
+                                                                <rect key="frame" x="181.66666666666663" y="0.0" width="171.33333333333337" height="48"/>
+                                                                <color key="backgroundColor" red="0.16078431372549021" green="0.17647058823529413" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" priority="999" constant="48" id="v2-0022"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                <state key="normal" title="Back">
+                                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <real key="value" value="13"/>
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <connections>
+                                                                    <action selector="muscleTapped:" destination="gf-00005" eventType="touchUpInside" id="v2-0023"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                    <stackView contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0031">
+                                                        <rect key="frame" x="0.0" y="57" width="353" height="48"/>
+                                                        <subviews>
+                                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0025">
+                                                                <rect key="frame" x="0.0" y="0.0" width="171.66666666666666" height="48"/>
+                                                                <color key="backgroundColor" red="0.16078431372549021" green="0.17647058823529413" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" priority="999" constant="48" id="v2-0026"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                <state key="normal" title="Legs">
+                                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <real key="value" value="13"/>
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <connections>
+                                                                    <action selector="muscleTapped:" destination="gf-00005" eventType="touchUpInside" id="v2-0027"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0028">
+                                                                <rect key="frame" x="181.66666666666663" y="0.0" width="171.33333333333337" height="48"/>
+                                                                <color key="backgroundColor" red="0.16078431372549021" green="0.17647058823529413" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" priority="999" constant="48" id="v2-0029"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                <state key="normal" title="Arms">
+                                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <real key="value" value="13"/>
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <connections>
+                                                                    <action selector="muscleTapped:" destination="gf-00005" eventType="touchUpInside" id="v2-0030"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </stackView>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0032">
+                                                <rect key="frame" x="0.0" y="556.66666666666663" width="353" height="164.33333333333337"/>
+                                                <subviews>
+                                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0033">
+                                                        <rect key="frame" x="16" y="16" width="321" height="132.33333333333334"/>
+                                                        <subviews>
+                                                            <label contentMode="scaleToFill" text="Exercise library" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00067">
+                                                                <rect key="frame" x="0.0" y="0.0" width="321" height="27.666666666666668"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="23"/>
+                                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <label contentMode="scaleToFill" text="Find new exercises and learn how to perform them." lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00068">
+                                                                <rect key="frame" x="0.0" y="35.666666666666742" width="321" height="40.666666666666657"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00069">
+                                                                <rect key="frame" x="0.0" y="84.333333333333371" width="321" height="48"/>
+                                                                <color key="backgroundColor" red="0.12549019607843137" green="0.12549019607843137" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00070"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                                <state key="normal" title="Browse exercises">
+                                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <real key="value" value="14"/>
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <connections>
+                                                                    <action selector="browseTapped:" destination="gf-00005" eventType="touchUpInside" id="gf-00071"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.14901960784313725" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstItem="v2-0033" firstAttribute="leading" secondItem="v2-0032" secondAttribute="leading" constant="16" id="v2-0034"/>
+                                                    <constraint firstAttribute="trailing" secondItem="v2-0033" secondAttribute="trailing" constant="16" id="v2-0035"/>
+                                                    <constraint firstItem="v2-0033" firstAttribute="top" secondItem="v2-0032" secondAttribute="top" constant="16" id="v2-0036"/>
+                                                    <constraint firstAttribute="bottom" secondItem="v2-0033" secondAttribute="bottom" constant="16" id="v2-0037"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="18"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                        </subviews>
+                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="gf-00042" firstAttribute="leading" secondItem="gf-00043" secondAttribute="leading" constant="20" id="gf-00049"/>
+                                    <constraint firstItem="gf-00043" firstAttribute="trailing" secondItem="gf-00042" secondAttribute="trailing" constant="20" id="gf-00050"/>
+                                    <constraint firstItem="gf-00042" firstAttribute="top" secondItem="gf-00043" secondAttribute="top" constant="20" id="gf-00051"/>
+                                    <constraint firstItem="gf-00043" firstAttribute="bottom" secondItem="gf-00042" secondAttribute="bottom" constant="20" id="gf-00052"/>
+                                    <constraint firstItem="gf-00042" firstAttribute="width" secondItem="gf-00044" secondAttribute="width" constant="-40" id="gf-00053"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="gf-00043"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="gf-00044"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gf-00040"/>
+                        <color key="backgroundColor" red="0.066666666666666666" green="0.078431372549019607" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="gf-00041" firstAttribute="leading" secondItem="gf-00040" secondAttribute="leading" id="gf-00045"/>
+                            <constraint firstItem="gf-00040" firstAttribute="trailing" secondItem="gf-00041" secondAttribute="trailing" id="gf-00046"/>
+                            <constraint firstItem="gf-00041" firstAttribute="top" secondItem="gf-00040" secondAttribute="top" id="gf-00047"/>
+                            <constraint firstItem="gf-00040" firstAttribute="bottom" secondItem="gf-00041" secondAttribute="bottom" id="gf-00048"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="GymFlow" id="gf-00054"/>
+                    <connections>
+                        <outlet property="summaryLabel" destination="gf-00060" id="gf-00061"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00037" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1370" y="-363"/>
+        </scene>
+        <!--Exercises-->
+        <scene sceneID="gf-00072">
+            <objects>
+                <viewController id="gf-00006" customClass="ExercisesViewController" customModule="GymFlow" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gf-00075">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00077">
+                                <rect key="frame" x="20" y="192" width="353" height="523"/>
+                                <subviews>
+                                    <label contentMode="scaleToFill" text="Exercise library" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00083">
+                                        <rect key="frame" x="0.0" y="0.0" width="353" height="171.66666666666666"/>
+                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="29"/>
+                                        <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </label>
+                                    <searchBar contentMode="scaleToFill" placeholder="Search exercises" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00084">
+                                        <rect key="frame" x="0.0" y="183.66666666666669" width="353" height="48"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="48" id="gf-00085"/>
+                                        </constraints>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </searchBar>
+                                    <segmentedControl contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00087">
+                                        <rect key="frame" x="0.0" y="243.66666666666669" width="353" height="35"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="34" id="gf-00088"/>
+                                        </constraints>
+                                        <segments>
+                                            <segment title="All"/>
+                                            <segment title="Chest"/>
+                                            <segment title="Back"/>
+                                            <segment title="Legs"/>
+                                            <segment title="Arms"/>
+                                        </segments>
+                                        <color key="selectedSegmentTintColor" red="0.31764705882352939" green="0.31764705882352939" blue="0.31764705882352939" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <connections>
+                                            <action selector="categoryChanged:" destination="gf-00006" eventType="valueChanged" id="gf-00090"/>
+                                        </connections>
+                                    </segmentedControl>
+                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00091">
+                                        <rect key="frame" x="0.0" y="289.66666666666669" width="353" height="48"/>
+                                        <color key="backgroundColor" red="0.12549019607843137" green="0.12549019607843137" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" priority="999" constant="48" id="gf-00092"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                        <state key="normal" title="Equipment filters">
+                                            <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </state>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="14"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="filterTapped:" destination="gf-00006" eventType="touchUpInside" id="gf-00093"/>
+                                        </connections>
+                                    </button>
+                                    <activityIndicatorView hidden="YES" contentMode="scaleToFill" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00094">
+                                        <rect key="frame" x="0.0" y="349.66666666666663" width="353" height="20"/>
+                                        <color key="color" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </activityIndicatorView>
+                                    <label contentMode="scaleToFill" text="Loading exercises…" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00096">
+                                        <rect key="frame" x="0.0" y="381.66666666666663" width="353" height="19.333333333333314"/>
+                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </label>
+                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00098">
+                                        <rect key="frame" x="0.0" y="413" width="353" height="48"/>
+                                        <color key="backgroundColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" priority="999" constant="48" id="gf-00099"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                        <state key="normal" title="Try again">
+                                            <color key="titleColor" red="0.062745098039215685" green="0.062745098039215685" blue="0.062745098039215685" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </state>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="14"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="retryTapped:" destination="gf-00006" eventType="touchUpInside" id="gf-00100"/>
+                                        </connections>
+                                    </button>
+                                    <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" rowHeight="-1" sectionHeaderHeight="22" sectionFooterHeight="22" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00102">
+                                        <rect key="frame" x="0.0" y="473" width="353" height="50"/>
+                                        <color key="backgroundColor" red="0.066666666666666666" green="0.078431372549019607" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <color key="separatorColor" red="0.20000000000000001" green="0.22745098039215686" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <prototypes>
+                                            <tableViewCell contentMode="scaleToFill" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="ExerciseCell" rowHeight="88" id="gf-00103" customClass="ExerciseCell" customModule="GymFlow" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="50" width="353" height="88"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="gf-00103" id="gf-00104">
+                                                    <rect key="frame" x="0.0" y="0.0" width="334.66666666666669" height="88"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <subviews>
+                                                        <stackView contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00105">
+                                                            <rect key="frame" x="10" y="10" width="302.66666666666669" height="68"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00110">
+                                                                    <rect key="frame" x="0.0" y="2" width="86" height="64"/>
+                                                                    <color key="backgroundColor" red="0.16470588235294117" green="0.19607843137254902" blue="0.16470588235294117" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                    <color key="tintColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" priority="999" constant="64" id="gf-00111"/>
+                                                                        <constraint firstAttribute="width" constant="86" id="gf-00112"/>
+                                                                    </constraints>
+                                                                    <userDefinedRuntimeAttributes>
+                                                                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                            <real key="value" value="14"/>
+                                                                        </userDefinedRuntimeAttribute>
+                                                                    </userDefinedRuntimeAttributes>
+                                                                </imageView>
+                                                                <stackView contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00113">
+                                                                    <rect key="frame" x="97.999999999999986" y="14.666666666666671" width="204.66666666666663" height="39"/>
+                                                                    <subviews>
+                                                                        <label contentMode="scaleToFill" ambiguous="YES" text="Exercise name" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00114">
+                                                                            <rect key="frame" x="0.0" y="0.0" width="204.66666666666666" height="19.333333333333332"/>
+                                                                            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                                            <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                        </label>
+                                                                        <label contentMode="scaleToFill" ambiguous="YES" text="Muscle · Equipment" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00115">
+                                                                            <rect key="frame" x="0.0" y="23.333333333333332" width="204.66666666666666" height="15.666666666666668"/>
+                                                                            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                                            <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                        </label>
+                                                                    </subviews>
+                                                                    <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </stackView>
+                                                            </subviews>
+                                                            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        </stackView>
+                                                    </subviews>
+                                                    <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <constraints>
+                                                        <constraint firstItem="gf-00105" firstAttribute="leading" secondItem="gf-00104" secondAttribute="leading" constant="10" id="gf-00106"/>
+                                                        <constraint firstAttribute="trailing" secondItem="gf-00105" secondAttribute="trailing" constant="10" id="gf-00107"/>
+                                                        <constraint firstItem="gf-00105" firstAttribute="top" secondItem="gf-00104" secondAttribute="top" priority="999" constant="10" id="gf-00108"/>
+                                                        <constraint firstAttribute="bottom" secondItem="gf-00105" secondAttribute="bottom" priority="999" constant="10" id="gf-00109"/>
+                                                    </constraints>
+                                                </tableViewCellContentView>
+                                                <color key="backgroundColor" red="0.10980392156862745" green="0.12941176470588237" blue="0.11372549019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <connections>
+                                                    <outlet property="infoLabel" destination="gf-00115" id="gf-00117"/>
+                                                    <outlet property="nameLabel" destination="gf-00114" id="gf-00116"/>
+                                                    <outlet property="photo" destination="gf-00110" id="gf-00118"/>
+                                                </connections>
+                                            </tableViewCell>
+                                        </prototypes>
+                                    </tableView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gf-00076"/>
+                        <color key="backgroundColor" red="0.066666666666666666" green="0.078431372549019607" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="gf-00077" firstAttribute="leading" secondItem="gf-00076" secondAttribute="leading" constant="20" id="gf-00078"/>
+                            <constraint firstItem="gf-00076" firstAttribute="trailing" secondItem="gf-00077" secondAttribute="trailing" constant="20" id="gf-00079"/>
+                            <constraint firstItem="gf-00077" firstAttribute="top" secondItem="gf-00076" secondAttribute="top" constant="20" id="gf-00080"/>
+                            <constraint firstItem="gf-00076" firstAttribute="bottom" secondItem="gf-00077" secondAttribute="bottom" constant="20" id="gf-00081"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Exercises" id="gf-00082"/>
+                    <connections>
+                        <outlet property="categoryControl" destination="gf-00087" id="gf-00089"/>
+                        <outlet property="retryButton" destination="gf-00098" id="gf-00101"/>
+                        <outlet property="searchBar" destination="gf-00084" id="gf-00086"/>
+                        <outlet property="spinner" destination="gf-00094" id="gf-00095"/>
+                        <outlet property="statusLabel" destination="gf-00096" id="gf-00097"/>
+                        <outlet property="tableView" destination="gf-00102" id="gf-00119"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00073" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2271" y="-363"/>
+        </scene>
+        <!--My Workout-->
+        <scene sceneID="gf-00120">
+            <objects>
+                <viewController id="gf-00007" customClass="WorkoutViewController" customModule="GymFlow" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gf-00123">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00125">
+                                <rect key="frame" x="20" y="192" width="353" height="523"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0054">
+                                        <rect key="frame" x="0.0" y="0.0" width="353" height="115.33333333333333"/>
+                                        <subviews>
+                                            <stackView contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0055">
+                                                <rect key="frame" x="16" y="16" width="321" height="83.333333333333329"/>
+                                                <subviews>
+                                                    <label contentMode="scaleToFill" text="YOUR TRAINING PLAN" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00131">
+                                                        <rect key="frame" x="0.0" y="0.0" width="321" height="15.666666666666666"/>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="13"/>
+                                                        <color key="textColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </label>
+                                                    <label contentMode="scaleToFill" text="Strength session" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00132">
+                                                        <rect key="frame" x="0.0" y="23.666666666666657" width="321" height="31.333333333333329"/>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="26"/>
+                                                        <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </label>
+                                                    <label contentMode="scaleToFill" text="0 exercises · 0 sets" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00133">
+                                                        <rect key="frame" x="0.0" y="63.000000000000007" width="321" height="20.333333333333336"/>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                        <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" red="0.12549019607843137" green="0.14901960784313725" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstItem="v2-0055" firstAttribute="leading" secondItem="v2-0054" secondAttribute="leading" constant="16" id="v2-0056"/>
+                                            <constraint firstAttribute="trailing" secondItem="v2-0055" secondAttribute="trailing" constant="16" id="v2-0057"/>
+                                            <constraint firstItem="v2-0055" firstAttribute="top" secondItem="v2-0054" secondAttribute="top" constant="16" id="v2-0058"/>
+                                            <constraint firstAttribute="bottom" secondItem="v2-0055" secondAttribute="bottom" constant="16" id="v2-0059"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="18"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <label contentMode="scaleToFill" text="Your workout is empty. Add an exercise to get started." lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00135">
+                                        <rect key="frame" x="0.0" y="127.33333333333329" width="353" height="273.66666666666674"/>
+                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </label>
+                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00137">
+                                        <rect key="frame" x="0.0" y="413" width="353" height="48"/>
+                                        <color key="backgroundColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" priority="999" constant="48" id="gf-00138"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                        <state key="normal" title="Add more exercises">
+                                            <color key="titleColor" red="0.062745098039215685" green="0.062745098039215685" blue="0.062745098039215685" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </state>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <real key="value" value="14"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="browseTapped:" destination="gf-00007" eventType="touchUpInside" id="gf-00139"/>
+                                        </connections>
+                                    </button>
+                                    <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" rowHeight="-1" sectionHeaderHeight="22" sectionFooterHeight="22" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00140">
+                                        <rect key="frame" x="0.0" y="473" width="353" height="50"/>
+                                        <color key="backgroundColor" red="0.066666666666666666" green="0.078431372549019607" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <color key="separatorColor" red="0.20000000000000001" green="0.22745098039215686" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <prototypes>
+                                            <tableViewCell contentMode="scaleToFill" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="ExerciseCell" rowHeight="88" id="gf-00141" customClass="ExerciseCell" customModule="GymFlow" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="50" width="353" height="88"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="gf-00141" id="gf-00142">
+                                                    <rect key="frame" x="0.0" y="0.0" width="334.66666666666669" height="88"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <subviews>
+                                                        <stackView contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00143">
+                                                            <rect key="frame" x="10" y="10" width="302.66666666666669" height="68"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00148">
+                                                                    <rect key="frame" x="0.0" y="2" width="86" height="64"/>
+                                                                    <color key="backgroundColor" red="0.16470588235294117" green="0.19607843137254902" blue="0.16470588235294117" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                    <color key="tintColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" priority="999" constant="64" id="gf-00149"/>
+                                                                        <constraint firstAttribute="width" constant="86" id="gf-00150"/>
+                                                                    </constraints>
+                                                                    <userDefinedRuntimeAttributes>
+                                                                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                            <real key="value" value="14"/>
+                                                                        </userDefinedRuntimeAttribute>
+                                                                    </userDefinedRuntimeAttributes>
+                                                                </imageView>
+                                                                <stackView contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00151">
+                                                                    <rect key="frame" x="97.999999999999986" y="14.666666666666671" width="204.66666666666663" height="39"/>
+                                                                    <subviews>
+                                                                        <label contentMode="scaleToFill" ambiguous="YES" text="Exercise name" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00152">
+                                                                            <rect key="frame" x="0.0" y="0.0" width="204.66666666666666" height="19.333333333333332"/>
+                                                                            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                                            <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                        </label>
+                                                                        <label contentMode="scaleToFill" ambiguous="YES" text="Muscle · Equipment" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00153">
+                                                                            <rect key="frame" x="0.0" y="23.333333333333332" width="204.66666666666666" height="15.666666666666668"/>
+                                                                            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                                            <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                        </label>
+                                                                    </subviews>
+                                                                    <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </stackView>
+                                                            </subviews>
+                                                            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        </stackView>
+                                                    </subviews>
+                                                    <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <constraints>
+                                                        <constraint firstItem="gf-00143" firstAttribute="leading" secondItem="gf-00142" secondAttribute="leading" constant="10" id="gf-00144"/>
+                                                        <constraint firstAttribute="trailing" secondItem="gf-00143" secondAttribute="trailing" constant="10" id="gf-00145"/>
+                                                        <constraint firstItem="gf-00143" firstAttribute="top" secondItem="gf-00142" secondAttribute="top" priority="999" constant="10" id="gf-00146"/>
+                                                        <constraint firstAttribute="bottom" secondItem="gf-00143" secondAttribute="bottom" priority="999" constant="10" id="gf-00147"/>
+                                                    </constraints>
+                                                </tableViewCellContentView>
+                                                <color key="backgroundColor" red="0.10980392156862745" green="0.12941176470588237" blue="0.11372549019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <connections>
+                                                    <outlet property="infoLabel" destination="gf-00153" id="gf-00155"/>
+                                                    <outlet property="nameLabel" destination="gf-00152" id="gf-00154"/>
+                                                    <outlet property="photo" destination="gf-00148" id="gf-00156"/>
+                                                </connections>
+                                            </tableViewCell>
+                                        </prototypes>
+                                    </tableView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gf-00124"/>
+                        <color key="backgroundColor" red="0.066666666666666666" green="0.078431372549019607" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="gf-00125" firstAttribute="leading" secondItem="gf-00124" secondAttribute="leading" constant="20" id="gf-00126"/>
+                            <constraint firstItem="gf-00124" firstAttribute="trailing" secondItem="gf-00125" secondAttribute="trailing" constant="20" id="gf-00127"/>
+                            <constraint firstItem="gf-00125" firstAttribute="top" secondItem="gf-00124" secondAttribute="top" constant="20" id="gf-00128"/>
+                            <constraint firstItem="gf-00124" firstAttribute="bottom" secondItem="gf-00125" secondAttribute="bottom" constant="20" id="gf-00129"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="My Workout" id="gf-00130"/>
+                    <connections>
+                        <outlet property="emptyLabel" destination="gf-00135" id="gf-00136"/>
+                        <outlet property="summaryLabel" destination="gf-00133" id="gf-00134"/>
+                        <outlet property="tableView" destination="gf-00140" id="gf-00157"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00121" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1410" y="709"/>
+        </scene>
+        <!--Exercise details-->
+        <scene sceneID="gf-00158">
+            <objects>
+                <viewController storyboardIdentifier="Detail" id="gf-00008" customClass="ExerciseDetailViewController" customModule="GymFlow" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gf-00161">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView contentMode="scaleToFill" keyboardDismissMode="onDrag" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00163">
+                                <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                                <subviews>
+                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00164">
+                                        <rect key="frame" x="20" y="20" width="353" height="649"/>
+                                        <subviews>
+                                            <label contentMode="scaleToFill" text="Exercise" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00177">
+                                                <rect key="frame" x="0.0" y="0.0" width="353" height="37"/>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="31"/>
+                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </label>
+                                            <label contentMode="scaleToFill" text="CHEST / BARBELL" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00179">
+                                                <rect key="frame" x="0.0" y="53" width="353" height="17"/>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="14"/>
+                                                <color key="textColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </label>
+                                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v3-preview">
+                                                <rect key="frame" x="0.0" y="86" width="353" height="230"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00181">
+                                                        <rect key="frame" x="0.0" y="0.0" width="353" height="230"/>
+                                                        <color key="backgroundColor" red="0.16470588235294117" green="0.19607843137254902" blue="0.16470588235294117" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <color key="tintColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <real key="value" value="14"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                    </imageView>
+                                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="v3-play-overlay">
+                                                        <rect key="frame" x="245" y="178" width="96" height="40"/>
+                                                        <color key="backgroundColor" red="0.77254900000000004" green="0.972549" blue="0.29019600000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="40" id="v3-play-h"/>
+                                                            <constraint firstAttribute="width" constant="96" id="v3-play-w"/>
+                                                        </constraints>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                        <state key="normal" title="▶  Play">
+                                                            <color key="titleColor" red="0.059999999999999998" green="0.059999999999999998" blue="0.059999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        </state>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <real key="value" value="12"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                        <connections>
+                                                            <action selector="videoTapped:" destination="gf-00008" eventType="touchUpInside" id="v3-play-action"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="230" id="gf-00182"/>
+                                                    <constraint firstAttribute="bottom" secondItem="v3-play-overlay" secondAttribute="bottom" constant="12" id="v3-play-bottom"/>
+                                                    <constraint firstAttribute="trailing" secondItem="v3-play-overlay" secondAttribute="trailing" constant="12" id="v3-play-trailing"/>
+                                                    <constraint firstItem="gf-00181" firstAttribute="bottom" secondItem="v3-preview" secondAttribute="bottom" id="v3-preview-bottom"/>
+                                                    <constraint firstItem="gf-00181" firstAttribute="leading" secondItem="v3-preview" secondAttribute="leading" id="v3-preview-leading"/>
+                                                    <constraint firstItem="gf-00181" firstAttribute="top" secondItem="v3-preview" secondAttribute="top" id="v3-preview-top"/>
+                                                    <constraint firstItem="gf-00181" firstAttribute="trailing" secondItem="v3-preview" secondAttribute="trailing" id="v3-preview-trailing"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="14"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0041">
+                                                <rect key="frame" x="0.0" y="332" width="353" height="122.66666666666669"/>
+                                                <subviews>
+                                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0042">
+                                                        <rect key="frame" x="13" y="13" width="327" height="96.666666666666671"/>
+                                                        <subviews>
+                                                            <label contentMode="scaleToFill" text="VIDEO DEMONSTRATION" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0039">
+                                                                <rect key="frame" x="0.0" y="0.0" width="327" height="15.666666666666666"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="13"/>
+                                                                <color key="textColor" red="0.66666666666666663" green="0.71764705882352942" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00184">
+                                                                <rect key="frame" x="0.0" y="23.666666666666686" width="327" height="48"/>
+                                                                <color key="backgroundColor" red="0.18823529411764706" green="0.24313725490196078" blue="0.17254901960784313" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00185"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                                <state key="normal" title="Watch tutorial">
+                                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                </state>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <real key="value" value="14"/>
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                                <connections>
+                                                                    <action selector="videoTapped:" destination="gf-00008" eventType="touchUpInside" id="gf-00186"/>
+                                                                </connections>
+                                                            </button>
+                                                            <label contentMode="scaleToFill" text="Video from wger · Full-screen player" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="v2-video-status">
+                                                                <rect key="frame" x="0.0" y="79.666666666666629" width="327" height="17"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                <color key="textColor" red="0.66666666666666663" green="0.71764705882352942" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.14901960784313725" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstItem="v2-0042" firstAttribute="leading" secondItem="v2-0041" secondAttribute="leading" constant="13" id="v2-0043"/>
+                                                    <constraint firstAttribute="trailing" secondItem="v2-0042" secondAttribute="trailing" constant="13" id="v2-0044"/>
+                                                    <constraint firstItem="v2-0042" firstAttribute="top" secondItem="v2-0041" secondAttribute="top" constant="13" id="v2-0045"/>
+                                                    <constraint firstAttribute="bottom" secondItem="v2-0042" secondAttribute="bottom" constant="13" id="v2-0046"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="18"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00193">
+                                                <rect key="frame" x="0.0" y="470.66666666666663" width="353" height="48"/>
+                                                <color key="backgroundColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00194"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <state key="normal" title="Add to workout">
+                                                    <color key="titleColor" red="0.062745098039215685" green="0.062745098039215685" blue="0.062745098039215685" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                </state>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="14"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="addTapped:" destination="gf-00008" eventType="touchUpInside" id="gf-00195"/>
+                                                </connections>
+                                            </button>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0047">
+                                                <rect key="frame" x="0.0" y="534.66666666666663" width="353" height="114.33333333333337"/>
+                                                <subviews>
+                                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0048">
+                                                        <rect key="frame" x="16" y="16" width="321" height="82.333333333333329"/>
+                                                        <subviews>
+                                                            <label contentMode="scaleToFill" text="How to perform" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00188">
+                                                                <rect key="frame" x="0.0" y="0.0" width="321" height="27.666666666666668"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="23"/>
+                                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <label contentMode="scaleToFill" text="Exercise instructions" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00189">
+                                                                <rect key="frame" x="0.0" y="37.666666666666742" width="321" height="20.333333333333329"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <label contentMode="scaleToFill" text="Source: wger" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00191">
+                                                                <rect key="frame" x="0.0" y="68" width="321" height="14.333333333333329"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                                                <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.14901960784313725" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstItem="v2-0048" firstAttribute="leading" secondItem="v2-0047" secondAttribute="leading" constant="16" id="v2-0049"/>
+                                                    <constraint firstAttribute="trailing" secondItem="v2-0048" secondAttribute="trailing" constant="16" id="v2-0050"/>
+                                                    <constraint firstItem="v2-0048" firstAttribute="top" secondItem="v2-0047" secondAttribute="top" constant="16" id="v2-0051"/>
+                                                    <constraint firstAttribute="bottom" secondItem="v2-0048" secondAttribute="bottom" constant="16" id="v2-0052"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="18"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                        </subviews>
+                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="gf-00164" firstAttribute="leading" secondItem="gf-00165" secondAttribute="leading" constant="20" id="gf-00171"/>
+                                    <constraint firstItem="gf-00165" firstAttribute="trailing" secondItem="gf-00164" secondAttribute="trailing" constant="20" id="gf-00172"/>
+                                    <constraint firstItem="gf-00164" firstAttribute="top" secondItem="gf-00165" secondAttribute="top" constant="20" id="gf-00173"/>
+                                    <constraint firstItem="gf-00165" firstAttribute="bottom" secondItem="gf-00164" secondAttribute="bottom" constant="20" id="gf-00174"/>
+                                    <constraint firstItem="gf-00164" firstAttribute="width" secondItem="gf-00166" secondAttribute="width" constant="-40" id="gf-00175"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="gf-00165"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="gf-00166"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gf-00162"/>
+                        <color key="backgroundColor" red="0.066666666666666666" green="0.078431372549019607" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="gf-00163" firstAttribute="leading" secondItem="gf-00162" secondAttribute="leading" id="gf-00167"/>
+                            <constraint firstItem="gf-00162" firstAttribute="trailing" secondItem="gf-00163" secondAttribute="trailing" id="gf-00168"/>
+                            <constraint firstItem="gf-00163" firstAttribute="top" secondItem="gf-00162" secondAttribute="top" id="gf-00169"/>
+                            <constraint firstItem="gf-00162" firstAttribute="bottom" secondItem="gf-00163" secondAttribute="bottom" id="gf-00170"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Exercise details" id="gf-00176"/>
+                    <connections>
+                        <outlet property="addButton" destination="gf-00193" id="gf-00196"/>
+                        <outlet property="creditLabel" destination="gf-00191" id="gf-00192"/>
+                        <outlet property="descriptionLabel" destination="gf-00189" id="gf-00190"/>
+                        <outlet property="groupLabel" destination="gf-00179" id="gf-00180"/>
+                        <outlet property="imageView" destination="gf-00181" id="gf-00183"/>
+                        <outlet property="nameLabel" destination="gf-00177" id="gf-00178"/>
+                        <outlet property="videoButton" destination="gf-00184" id="gf-00187"/>
+                        <outlet property="videoStatusLabel" destination="v2-video-status" id="v2-0053"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00159" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4062" y="-285"/>
+        </scene>
+        <!--Add Exercise View Controller-->
+        <scene sceneID="gf-00197">
+            <objects>
+                <viewController storyboardIdentifier="Editor" id="gf-00009" customClass="AddExerciseViewController" customModule="GymFlow" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gf-00200">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView contentMode="scaleToFill" keyboardDismissMode="onDrag" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00202">
+                                <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                                <subviews>
+                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="14" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00203">
+                                        <rect key="frame" x="20" y="20" width="353" height="601"/>
+                                        <subviews>
+                                            <label contentMode="scaleToFill" text="Add exercise" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00215">
+                                                <rect key="frame" x="0.0" y="0.0" width="353" height="36"/>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </label>
+                                            <label contentMode="scaleToFill" text="Exerciсе" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00217">
+                                                <rect key="frame" x="0.0" y="50" width="353" height="23"/>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="19"/>
+                                                <color key="textColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0060">
+                                                <rect key="frame" x="0.0" y="87" width="353" height="258"/>
+                                                <subviews>
+                                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0061">
+                                                        <rect key="frame" x="16" y="16" width="321" height="226"/>
+                                                        <subviews>
+                                                            <label contentMode="scaleToFill" text="Sets" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00219">
+                                                                <rect key="frame" x="0.0" y="0.0" width="321" height="18"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <textField contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="3" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00220">
+                                                                <rect key="frame" x="0.0" y="26" width="321" height="44"/>
+                                                                <color key="backgroundColor" red="0.14901960784313725" green="0.17647058823529413" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="44" id="gf-00221"/>
+                                                                </constraints>
+                                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                                                            </textField>
+                                                            <label contentMode="scaleToFill" text="Reps" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00223">
+                                                                <rect key="frame" x="0.0" y="78" width="321" height="18"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <textField contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="10" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00224">
+                                                                <rect key="frame" x="0.0" y="104" width="321" height="44"/>
+                                                                <color key="backgroundColor" red="0.14901960784313725" green="0.17647058823529413" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="44" id="gf-00225"/>
+                                                                </constraints>
+                                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                                                            </textField>
+                                                            <label contentMode="scaleToFill" text="Weight (kg)" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00227">
+                                                                <rect key="frame" x="0.0" y="156" width="321" height="18"/>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </label>
+                                                            <textField contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="0" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00228">
+                                                                <rect key="frame" x="0.0" y="182" width="321" height="44"/>
+                                                                <color key="backgroundColor" red="0.14901960784313725" green="0.17647058823529413" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="44" id="gf-00229"/>
+                                                                </constraints>
+                                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                <textInputTraits key="textInputTraits" keyboardType="decimalPad"/>
+                                                            </textField>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.14901960784313725" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstItem="v2-0061" firstAttribute="leading" secondItem="v2-0060" secondAttribute="leading" constant="16" id="v2-0062"/>
+                                                    <constraint firstAttribute="trailing" secondItem="v2-0061" secondAttribute="trailing" constant="16" id="v2-0063"/>
+                                                    <constraint firstItem="v2-0061" firstAttribute="top" secondItem="v2-0060" secondAttribute="top" constant="16" id="v2-0064"/>
+                                                    <constraint firstAttribute="bottom" secondItem="v2-0061" secondAttribute="bottom" constant="16" id="v2-0065"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="18"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0066">
+                                                <rect key="frame" x="0.0" y="359" width="353" height="56"/>
+                                                <subviews>
+                                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="v2-0067">
+                                                        <rect key="frame" x="14" y="14" width="325" height="28"/>
+                                                        <subviews>
+                                                            <stackView contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00231">
+                                                                <rect key="frame" x="0.0" y="0.0" width="325" height="28"/>
+                                                                <subviews>
+                                                                    <label contentMode="scaleToFill" ambiguous="YES" text="Include in workout" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00232">
+                                                                        <rect key="frame" x="0.0" y="4" width="138.66666666666666" height="20.333333333333332"/>
+                                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                        <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                    </label>
+                                                                    <switch contentMode="scaleToFill" ambiguous="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00233">
+                                                                        <rect key="frame" x="150.66666666666663" y="0.0" width="176.33333333333337" height="28"/>
+                                                                        <color key="onTintColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                    </switch>
+                                                                </subviews>
+                                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            </stackView>
+                                                        </subviews>
+                                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.14901960784313725" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstItem="v2-0067" firstAttribute="leading" secondItem="v2-0066" secondAttribute="leading" constant="14" id="v2-0068"/>
+                                                    <constraint firstAttribute="trailing" secondItem="v2-0067" secondAttribute="trailing" constant="14" id="v2-0069"/>
+                                                    <constraint firstItem="v2-0067" firstAttribute="top" secondItem="v2-0066" secondAttribute="top" constant="14" id="v2-0070"/>
+                                                    <constraint firstAttribute="bottom" secondItem="v2-0067" secondAttribute="bottom" constant="14" id="v2-0071"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="18"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00235">
+                                                <rect key="frame" x="0.0" y="429" width="353" height="48"/>
+                                                <color key="backgroundColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00236"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <state key="normal" title="Save exercise">
+                                                    <color key="titleColor" red="0.062745098039215685" green="0.062745098039215685" blue="0.062745098039215685" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                </state>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="14"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="saveTapped:" destination="gf-00009" eventType="touchUpInside" id="gf-00237"/>
+                                                </connections>
+                                            </button>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00239">
+                                                <rect key="frame" x="0.0" y="491" width="353" height="48"/>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.12549019607843137" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00240"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <state key="normal" title="Remove exercise">
+                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                </state>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="14"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="removeTapped:" destination="gf-00009" eventType="touchUpInside" id="gf-00241"/>
+                                                </connections>
+                                            </button>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00243">
+                                                <rect key="frame" x="0.0" y="553" width="353" height="48"/>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.12549019607843137" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00244"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <state key="normal" title="Cancel">
+                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                </state>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="14"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="cancelTapped:" destination="gf-00009" eventType="touchUpInside" id="gf-00245"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="gf-00203" firstAttribute="leading" secondItem="gf-00204" secondAttribute="leading" constant="20" id="gf-00210"/>
+                                    <constraint firstItem="gf-00204" firstAttribute="trailing" secondItem="gf-00203" secondAttribute="trailing" constant="20" id="gf-00211"/>
+                                    <constraint firstItem="gf-00203" firstAttribute="top" secondItem="gf-00204" secondAttribute="top" constant="20" id="gf-00212"/>
+                                    <constraint firstItem="gf-00204" firstAttribute="bottom" secondItem="gf-00203" secondAttribute="bottom" constant="20" id="gf-00213"/>
+                                    <constraint firstItem="gf-00203" firstAttribute="width" secondItem="gf-00205" secondAttribute="width" constant="-40" id="gf-00214"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="gf-00204"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="gf-00205"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gf-00201"/>
+                        <color key="backgroundColor" red="0.066666666666666666" green="0.078431372549019607" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="gf-00202" firstAttribute="leading" secondItem="gf-00201" secondAttribute="leading" id="gf-00206"/>
+                            <constraint firstItem="gf-00201" firstAttribute="trailing" secondItem="gf-00202" secondAttribute="trailing" id="gf-00207"/>
+                            <constraint firstItem="gf-00202" firstAttribute="top" secondItem="gf-00201" secondAttribute="top" id="gf-00208"/>
+                            <constraint firstItem="gf-00201" firstAttribute="bottom" secondItem="gf-00202" secondAttribute="bottom" id="gf-00209"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="heading" destination="gf-00215" id="gf-00216"/>
+                        <outlet property="includedSwitch" destination="gf-00233" id="gf-00234"/>
+                        <outlet property="nameLabel" destination="gf-00217" id="gf-00218"/>
+                        <outlet property="removeButton" destination="gf-00239" id="gf-00242"/>
+                        <outlet property="repsField" destination="gf-00224" id="gf-00226"/>
+                        <outlet property="saveButton" destination="gf-00235" id="gf-00238"/>
+                        <outlet property="setsField" destination="gf-00220" id="gf-00222"/>
+                        <outlet property="weightField" destination="gf-00228" id="gf-00230"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00198" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4833" y="-285"/>
+        </scene>
+        <!--Filters View Controller-->
+        <scene sceneID="gf-00246">
+            <objects>
+                <viewController storyboardIdentifier="Filters" id="gf-00010" customClass="FiltersViewController" customModule="GymFlow" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gf-00249">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView contentMode="scaleToFill" keyboardDismissMode="onDrag" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00251">
+                                <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                                <subviews>
+                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="14" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00252">
+                                        <rect key="frame" x="20" y="20" width="353" height="279.33333333333331"/>
+                                        <subviews>
+                                            <label contentMode="scaleToFill" text="Filters" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00264">
+                                                <rect key="frame" x="0.0" y="0.0" width="353" height="36"/>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </label>
+                                            <label contentMode="scaleToFill" text="Equipment" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00265">
+                                                <rect key="frame" x="0.0" y="50" width="353" height="24"/>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </label>
+                                            <segmentedControl contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00266">
+                                                <rect key="frame" x="0.0" y="88" width="353" height="35"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="34" id="gf-00267"/>
+                                                </constraints>
+                                                <segments>
+                                                    <segment title="All"/>
+                                                    <segment title="Barbell"/>
+                                                    <segment title="Dumbbell"/>
+                                                    <segment title="Machine"/>
+                                                </segments>
+                                                <color key="selectedSegmentTintColor" red="0.31764705882352939" green="0.31764705882352939" blue="0.31764705882352939" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </segmentedControl>
+                                            <label contentMode="scaleToFill" text="Choose which equipment to show in the library." lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00269">
+                                                <rect key="frame" x="0.0" y="136" width="353" height="19.333333333333343"/>
+                                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            </label>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00270">
+                                                <rect key="frame" x="0.0" y="169.33333333333331" width="353" height="48"/>
+                                                <color key="backgroundColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00271"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <state key="normal" title="Apply filters">
+                                                    <color key="titleColor" red="0.062745098039215685" green="0.062745098039215685" blue="0.062745098039215685" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                </state>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="14"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="applyTapped:" destination="gf-00010" eventType="touchUpInside" id="gf-00272"/>
+                                                </connections>
+                                            </button>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gf-00273">
+                                                <rect key="frame" x="0.0" y="231.33333333333331" width="353" height="48"/>
+                                                <color key="backgroundColor" red="0.12549019607843137" green="0.12549019607843137" blue="0.12549019607843137" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" priority="999" constant="48" id="gf-00274"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <state key="normal" title="Cancel">
+                                                    <color key="titleColor" red="0.77254901960784317" green="0.97254901960784312" blue="0.29019607843137257" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                </state>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <real key="value" value="14"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="cancelTapped:" destination="gf-00010" eventType="touchUpInside" id="gf-00275"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="gf-00252" firstAttribute="leading" secondItem="gf-00253" secondAttribute="leading" constant="20" id="gf-00259"/>
+                                    <constraint firstItem="gf-00253" firstAttribute="trailing" secondItem="gf-00252" secondAttribute="trailing" constant="20" id="gf-00260"/>
+                                    <constraint firstItem="gf-00252" firstAttribute="top" secondItem="gf-00253" secondAttribute="top" constant="20" id="gf-00261"/>
+                                    <constraint firstItem="gf-00253" firstAttribute="bottom" secondItem="gf-00252" secondAttribute="bottom" constant="20" id="gf-00262"/>
+                                    <constraint firstItem="gf-00252" firstAttribute="width" secondItem="gf-00254" secondAttribute="width" constant="-40" id="gf-00263"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="gf-00253"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="gf-00254"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gf-00250"/>
+                        <color key="backgroundColor" red="0.066666666666666666" green="0.078431372549019607" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="gf-00251" firstAttribute="leading" secondItem="gf-00250" secondAttribute="leading" id="gf-00255"/>
+                            <constraint firstItem="gf-00250" firstAttribute="trailing" secondItem="gf-00251" secondAttribute="trailing" id="gf-00256"/>
+                            <constraint firstItem="gf-00251" firstAttribute="top" secondItem="gf-00250" secondAttribute="top" id="gf-00257"/>
+                            <constraint firstItem="gf-00250" firstAttribute="bottom" secondItem="gf-00251" secondAttribute="bottom" id="gf-00258"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="equipmentControl" destination="gf-00266" id="gf-00268"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00247" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4555" y="477"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="HeroDumbbell" width="240" height="240"/>
+    </resources>
+</document>
