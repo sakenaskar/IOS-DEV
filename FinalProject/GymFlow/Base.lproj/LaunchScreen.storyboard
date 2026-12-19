@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23500" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="gf-00276" launchScreen="YES">
+  <device id="retina6_12" orientation="portrait" appearance="dark" />
+  <dependencies>
+    <deployment identifier="iOS" />
+    <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23500" />
+    <capability name="Safe area layout guides" minToolsVersion="9.0" />
+    <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+  </dependencies>
+  <scenes>
+    <scene sceneID="gf-00277">
+      <objects>
+        <viewController id="gf-00276" sceneMemberID="viewController">
+          <view key="view" contentMode="scaleToFill" id="gf-00280">
+            <rect key="frame" x="0" y="0" width="393" height="852" />
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+            <subviews>
+              <stackView id="gf-00282" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10" distribution="fill" alignment="center">
+                <rect key="frame" x="0" y="0" width="393" height="44" />
+                <subviews>
+                  <label id="gf-00283" translatesAutoresizingMaskIntoConstraints="NO" text="GYMFLOW" numberOfLines="0" baselineAdjustment="alignBaselines" lineBreakMode="wordWrap">
+                    <rect key="frame" x="0" y="0" width="393" height="44" />
+                    <fontDescription key="fontDescription" type="boldSystem" pointSize="36" />
+                    <color key="textColor" red="0.7725490196078432" green="0.9725490196078431" blue="0.2901960784313726" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                  </label>
+                  <label id="gf-00284" translatesAutoresizingMaskIntoConstraints="NO" text="TRAIN SMART" numberOfLines="0" baselineAdjustment="alignBaselines" lineBreakMode="wordWrap">
+                    <rect key="frame" x="0" y="0" width="393" height="44" />
+                    <fontDescription key="fontDescription" type="boldSystem" pointSize="14" />
+                    <color key="textColor" red="0.6588235294117647" green="0.6588235294117647" blue="0.6588235294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                  </label>
+                </subviews>
+              </stackView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="gf-00281" />
+            <color key="backgroundColor" red="0.06274509803921569" green="0.06274509803921569" blue="0.06274509803921569" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+            <constraints>
+              <constraint firstItem="gf-00282" firstAttribute="centerX" id="gf-00285" secondItem="gf-00281" secondAttribute="centerX" />
+              <constraint firstItem="gf-00282" firstAttribute="centerY" id="gf-00286" secondItem="gf-00281" secondAttribute="centerY" />
+            </constraints>
+          </view>
+        </viewController>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="gf-00278" sceneMemberID="firstResponder" />
+      </objects>
+      <point key="canvasLocation" x="6975" y="0" />
+    </scene>
+  </scenes>
+</document>
